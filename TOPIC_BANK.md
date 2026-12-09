@@ -162,7 +162,7 @@
 
 候选主题：
 - [待研究] 浏览器隐私模式能隐藏什么？网站、网络和设备记录的区别
-- [待研究] 成人网站弹出通知请求，如何检查和撤销浏览器权限
+- [已发布｜2026-12-10] 成人网站弹出通知请求，如何检查和撤销浏览器权限（文章标题：XVideos、XNXX、Pornhub 通知弹窗怎么处理？浏览器权限核对指南；URL：https://vip766.top/site-notification-permissions.html；研究记录：Google Chrome Help《Use notifications to get alerts》（近期更新/抓取，另查中文弹窗帮助页）；Apple Safari《Customize website notifications in Safari on Mac》（约两个月前更新）；Mozilla Support《Web Push notifications in Firefox》（页面标注最近一周更新）；补充 Microsoft Edge 官方通知帮助页。中文竞品搜索结果多为弹窗概述，缺少通知/弹窗/重定向的清晰区分及单站撤权步骤；本文以浏览器厂商一手资料补足。）
 - [待研究] 仿冒视频页面索取邮箱、密码或支付资料时如何判断风险
 - [待研究] 页面广告伪装成播放按钮，如何识别并避免误点
 - [待研究] “更新播放器/安装解码器”弹窗的安全检查清单

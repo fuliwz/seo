@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow"><title>静态网站 sitemap.xml 站点地图制作与提交方法</title><meta name="description" content="说明 XML 站点地图的作用、基本格式、URL 规范和 Search Console 提交方式。"><meta name="keywords" content="成人平台中文指南,隐私安全,平台使用说明"><meta name="author" content="中文平台资讯站"><link rel="canonical" href="https://fuliwz.github.io/seo/articles/sitemap-static-site.html"><style>:root{color-scheme:dark;--bg:#101114;--panel:#1a1c21;--text:#eceef2;--muted:#a9afb9;--accent:#ff858c;--line:#30343c}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.85 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:var(--accent)}.wrap{width:min(800px,calc(100% - 32px));margin:auto}header{padding:34px 0 22px;border-bottom:1px solid var(--line)}h1{font-size:clamp(27px,5vw,39px);line-height:1.35;margin:12px 0}h2{font-size:22px;margin:30px 0 8px}p{margin:13px 0}li{margin:8px 0}.meta,.muted{color:var(--muted);font-size:14px}.notice{background:var(--panel);border:1px solid var(--line);padding:14px 17px;border-radius:12px}code{background:#252830;padding:2px 5px;border-radius:4px}footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0;color:var(--muted);font-size:14px}</style></head><body><header><div class="wrap"><div class="meta"><a href="../index.html">首页</a> / 指南 · 2026-12-09</div><h1>静态网站 sitemap.xml 站点地图制作与提交方法</h1><p class="muted">说明 XML 站点地图的作用、基本格式、URL 规范和 Search Console 提交方式。</p></div></header><main class="wrap">
+<p>sitemap.xml 是向搜索引擎提供网站重要 URL 列表的一种方式。它可以帮助搜索引擎发现站内页面，但提交站点地图不代表页面一定会被抓取或收录。</p>
+<h2>一、最简单的 XML 格式</h2><pre><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"&gt;
+  &lt;url&gt;
+    &lt;loc&gt;https://fuliwz.github.io/seo/&lt;/loc&gt;
+  &lt;/url&gt;
+  &lt;url&gt;
+    &lt;loc&gt;https://fuliwz.github.io/seo/articles/example.html&lt;/loc&gt;
+  &lt;/url&gt;
+&lt;/urlset&gt;</code></pre>
+<p>示例中的域名和路径只有在 Pages 实际发布地址确认后才能使用。每个 loc 都应是可访问的规范 URL。</p>
+<h2>二、哪些页面应该加入</h2><p>通常加入首页、分类页和希望搜索引擎发现的原创文章。不要加入 404 页面、重定向地址、重复参数 URL 或明确不希望索引的页面。</p>
+<h2>三、更新规则</h2><p>新增文章后更新 sitemap，删除文章后同步移除。不要为了显示“每天更新”而伪造 lastmod；只有页面确实发生实质修改时才更新最后修改时间。</p>
+<h2>四、提交和检查</h2><ol><li>在浏览器打开 sitemap.xml，确认 XML 可正常读取。</li><li>检查每条 URL 是否能正常返回页面。</li><li>在 Google Search Console 的站点地图报告提交 sitemap URL。</li><li>留意读取成功、发现 URL 数量和后续索引状态。</li></ol>
+<p>参考：<a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview">Google 站点地图指南</a>、<a href="https://www.sitemaps.org/protocol.html">Sitemaps 协议</a>。</p><p class="muted">本文为独立中文资料整理，不代表相关平台官方立场。请遵守所在地法律及平台规则，内容仅面向合法成年读者。</p></main><footer><div class="wrap"><a href="../index.html">返回首页</a> · 独立资讯站，与相关平台无隶属或授权关系。</div></footer></body></html>

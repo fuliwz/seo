@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fuliwz.github.io/seo/sitemap.xml
+Sitemap: https://vip766.top/sitemap.xml

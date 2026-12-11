@@ -164,7 +164,7 @@
 - [已发布｜2026-12-11] 浏览器隐私模式能隐藏什么？网站、网络和设备记录的区别（文章标题：XVideos、XNXX、Pornhub 无痕浏览有用吗？隐私模式能隐藏哪些记录；URL：https://vip766.top/private-browsing-privacy-guide.html；研究记录：Google Chrome Help《Browse in Incognito mode》（页面未显示明确发布日期，2026-12-11核实）；Mozilla Support《Private Browsing - Use Firefox without saving history》（页面显示近期更新，2026-12-11核实）；Apple iPhone User Guide《Browse the web privately in Safari on iPhone》（按当前指南版本核实）。搜索意图聚焦本机历史记录、Cookie、下载与网站/网络可见性，与通知权限文章不同；新增三浏览器对照表和使用核对清单。）
 - [已发布｜2026-12-10] 成人网站弹出通知请求，如何检查和撤销浏览器权限（文章标题：XVideos、XNXX、Pornhub 通知弹窗怎么处理？浏览器权限核对指南；URL：https://vip766.top/site-notification-permissions.html；研究记录：Google Chrome Help《Use notifications to get alerts》（近期更新/抓取，另查中文弹窗帮助页）；Apple Safari《Customize website notifications in Safari on Mac》（约两个月前更新）；Mozilla Support《Web Push notifications in Firefox》（页面标注最近一周更新）；补充 Microsoft Edge 官方通知帮助页。中文竞品搜索结果多为弹窗概述，缺少通知/弹窗/重定向的清晰区分及单站撤权步骤；本文以浏览器厂商一手资料补足。）
 - [待研究] 仿冒视频页面索取邮箱、密码或支付资料时如何判断风险
-- [待研究] 页面广告伪装成播放按钮，如何识别并避免误点
+- [已发布｜2026-12-11] 页面广告伪装成播放按钮，如何识别并避免误点（文章标题：XVideos、XNXX、Pornhub 假播放按钮与更新播放器弹窗怎么辨别？；URL：https://vip766.top/player-popup-safety-guide.html；研究记录：中文 Google 结果核对 2026-12-11，相关页面包括《成人影视网站恶意广告风险：成立条件与浏览防护》（2026-12-07）、《在线看视频遇到弹窗广告怎么办？完整版免费在线播放时的处理方法》（2026-12-05）、《成人网站弹窗如何处理：安全关闭并恢复浏览器的操作步骤》（2026-12-04）；这些结果多为泛化的弹窗风险说明，部分来自同一聚合域名，未提供针对假播放控件、浏览器通知和软件更新入口的清晰区分。英文一手资料核对：Google Chrome Help《Remove unwanted ads, pop-ups & malware》（未显示明确发布日期，2026-12-11核实）、《Block or allow pop-ups in Chrome》（2026-12-11核实）；Microsoft Support《Prevent online scams with the scareware blocker in Microsoft Edge》（2026-12-11核实）。本文补充交互结果判断、Chrome 单站权限处理、Edge 恐吓软件提示和误下载后的分级处置。）
 - [待研究] “更新播放器/安装解码器”弹窗的安全检查清单
 - [待研究] Cookie、第三方 Cookie 与站点偏好设置有什么关系？
 - [待研究] 共享设备浏览后，如何检查登录状态、下载记录和站点权限

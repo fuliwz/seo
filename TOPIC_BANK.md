@@ -166,7 +166,7 @@
 - [待研究] 仿冒视频页面索取邮箱、密码或支付资料时如何判断风险
 - [已发布｜2026-12-11] 页面广告伪装成播放按钮，如何识别并避免误点（文章标题：XVideos、XNXX、Pornhub 假播放按钮与更新播放器弹窗怎么辨别？；URL：https://vip766.top/player-popup-safety-guide.html；研究记录：中文 Google 结果核对 2026-12-11，相关页面包括《成人影视网站恶意广告风险：成立条件与浏览防护》（2026-12-07）、《在线看视频遇到弹窗广告怎么办？完整版免费在线播放时的处理方法》（2026-12-05）、《成人网站弹窗如何处理：安全关闭并恢复浏览器的操作步骤》（2026-12-04）；这些结果多为泛化的弹窗风险说明，部分来自同一聚合域名，未提供针对假播放控件、浏览器通知和软件更新入口的清晰区分。英文一手资料核对：Google Chrome Help《Remove unwanted ads, pop-ups & malware》（未显示明确发布日期，2026-12-11核实）、《Block or allow pop-ups in Chrome》（2026-12-11核实）；Microsoft Support《Prevent online scams with the scareware blocker in Microsoft Edge》（2026-12-11核实）。本文补充交互结果判断、Chrome 单站权限处理、Edge 恐吓软件提示和误下载后的分级处置。）
 - [待研究] “更新播放器/安装解码器”弹窗的安全检查清单
-- [待研究] Cookie、第三方 Cookie 与站点偏好设置有什么关系？
+- [已发布｜2026-12-15] Cookie、第三方 Cookie 与站点偏好设置有什么关系？（文章标题：XVideos、XNXX、Pornhub Cookie 被阻止怎么办？浏览器站点数据说明；URL：https://vip766.top/cookie-settings-guide.html；北京时间发布日期：2026-12-15 06:56:43；研究记录：英文一手资料核对 Google Chrome Help《Delete, allow, and manage cookies in Chrome》（2026-12-15 核实，页面未标明确发布日期）、Apple Support《If Safari doesn’t work as expected on Mac》（2026-12-15 核实，持续维护页面，原始发布日期未明确）、Chrome Enterprise《Allow or restrict third-party cookies》（2026-12-15 核实，页面含历史政策背景，未将历史计划写成当前全体用户状态）；中文 Google 搜索结果检查 2026-12-15，相关页面包括《Pornhub无法访问怎么办？原因解析与排查恢复方法》（2026-12-14）、《Pornhub视频无法播放怎么办？按网络、浏览器到设备逐步排查》（2026-11-28）、《Pornhub无法访问怎么办？按网络、浏览器与限制顺序排查》（2026-12-07）。现有中文页面多将 Cookie 与缓存作为通用故障步骤，未清楚区分第一方 Cookie、第三方 Cookie、缓存及 Safari 网站数据，也缺少最小化调整与清理后影响说明。本文明确不推断三个平台的具体 Cookie 名称或必需域名。）
 - [待研究] 共享设备浏览后，如何检查登录状态、下载记录和站点权限
 - [待研究] 年龄验证涉及哪些隐私信息？提交前应核对哪些事项
 - [待研究] 如何识别仿冒客服、假会员付款页和虚假账号恢复页面？

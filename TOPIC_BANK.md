@@ -213,7 +213,7 @@
 候选主题：
 - [待研究] XVideos 页面浏览器翻译不准确时，如何识别重要提示的原文
 - [待研究] XNXX 页面语言切换与浏览器自动翻译有什么区别？
-- [待研究] Pornhub 页面字体过小或布局拥挤，如何调整浏览器显示
+- [已发布｜2026-12-18] Pornhub 页面字体过小或布局拥挤，如何调整浏览器显示（文章标题：Pornhub 页面字体太小或布局拥挤怎么办？浏览器缩放与显示设置指南；URL：https://vip766.top/pornhub-display-zoom-guide.html；北京时间发布日期：2026-12-18 07:02:00；研究记录：中文 Google 搜索以“Pornhub 页面字体太小、页面放大后布局拥挤”等表达核对，未找到可作为平台专属显示功能依据的可靠中文一手资料；英文一手资料核对 Google Chrome Help《Change text, image & video sizes (zoom)》（2026-12-18 核实，页面未显示明确发布日期）、Microsoft Support《Accessibility features in Microsoft Edge》（2026-12-18 核实，持续维护页面）、Mozilla Support《Font size and zoom》（页面显示 2026-10-05 更新，2026-12-18 核实）、W3C WAI《How to Change Text Size or Colors》（2025-08-20 更新）。研究主题分别涉及浏览器站点级缩放/字体大小、Edge 页面与系统文字缩放、Firefox 文字专属缩放和最小字体，以及文字放大后的重叠/截断风险。未发现可核实的 Pornhub 专属字体设置，文章仅解释通用浏览器能力，明确不推断平台内部功能。)
 - [待研究] 字幕/说明文字不显示时，如何区分视频本身与浏览器显示问题
 - [待研究] 键盘导航和屏幕阅读器使用网页时应注意哪些通用设置？
 

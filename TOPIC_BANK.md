@@ -211,6 +211,7 @@
 - font size、screen reader、keyboard navigation、language settings
 
 候选主题：
+- [已发布｜2026-12-19] Pornhub 页面语言、标题本地化与浏览器翻译如何区分？（文章标题：Pornhub 中文界面怎么设置？网站语言、标题翻译与浏览器翻译区别；URL：https://vip766.top/pornhub-language-settings-guide.html；北京时间发布日期：2026-12-19 06:55:30；研究记录：中文 Google 搜索以“Pornhub 中文版、Pornhub 中文界面、Pornhub 标题翻译”等表达核对，结果多将“中文版”作为宽泛称呼，未能证明存在独立中国版；英文一手资料核对 Pornhub 新闻稿《Adds Arabic to Its Growing Global Language Lineup》（2026-10-08 发布，2026-12-19 核实，说明当时支持 14 种语言、菜单本地化及标题/标签自动翻译）、Google Chrome Help《翻译网页和更改 Chrome 语言》（持续维护页面，2026-12-19 核实）；另查 XNXX Independent Audit Report 2025（报告核对搜索栏、分类与国家/类别选项，但未证明与 Pornhub 相同的界面语言或标题翻译能力）。内容缺口是搜索结果常混淆网站界面语言、标题/标签本地化与浏览器翻译；文章将三者拆开，并限定 Pornhub 14 种语言为 2026-10-08 新闻稿时点信息，不作永久保证。）
 - [待研究] XVideos 页面浏览器翻译不准确时，如何识别重要提示的原文
 - [待研究] XNXX 页面语言切换与浏览器自动翻译有什么区别？
 - [已发布｜2026-12-18] Pornhub 页面字体过小或布局拥挤，如何调整浏览器显示（文章标题：Pornhub 页面字体太小或布局拥挤怎么办？浏览器缩放与显示设置指南；URL：https://vip766.top/pornhub-display-zoom-guide.html；北京时间发布日期：2026-12-18 07:02:00；研究记录：中文 Google 搜索以“Pornhub 页面字体太小、页面放大后布局拥挤”等表达核对，未找到可作为平台专属显示功能依据的可靠中文一手资料；英文一手资料核对 Google Chrome Help《Change text, image & video sizes (zoom)》（2026-12-18 核实，页面未显示明确发布日期）、Microsoft Support《Accessibility features in Microsoft Edge》（2026-12-18 核实，持续维护页面）、Mozilla Support《Font size and zoom》（页面显示 2026-10-05 更新，2026-12-18 核实）、W3C WAI《How to Change Text Size or Colors》（2025-08-20 更新）。研究主题分别涉及浏览器站点级缩放/字体大小、Edge 页面与系统文字缩放、Firefox 文字专属缩放和最小字体，以及文字放大后的重叠/截断风险。未发现可核实的 Pornhub 专属字体设置，文章仅解释通用浏览器能力，明确不推断平台内部功能。)

@@ -92,6 +92,9 @@
 - [待研究] 页面出现 429 或请求过多提示：含义、等待与正常使用边界
 - [待研究] 年龄验证提示、地区不可用提示与网站宕机如何区分（不提供绕过方法）
 
+
+- [已发布｜2026-12-22] DNS_PROBE_FINISHED_NXDOMAIN 名称解析错误及诊断（文章标题：XVideos、XNXX、Pornhub 打不开显示 DNS_PROBE_FINISHED_NXDOMAIN？原因与排查指南；URL：https://vip766.top/dns-probe-finished-nxdomain-guide.html；北京时间发布日期：2026-12-22 07:01:06；研究记录：中文 Google 搜索核对《常见的 DNS 问题及解决方法》（Cloudflare 中文学习中心，2026-12-22 核实，解释 NXDOMAIN 与客户端拼写、缓存、解析器问题）、《修复 Chrome 中的连接和加载错误》（Google Chrome 帮助，2026-12-22 核实，说明网址、设备网络、浏览器与网站端诊断）、《DNS_PROBE_FINISHED_NXDOMAIN是什么意思？DNS域名解析故障排查教程》（机场实验室，2026-12-22 检索，说明 NXDOMAIN 与 DNS 阶段诊断）；英文/一手资料核对 Cloudflare《Fix DNS_PROBE_FINISHED_NXDOMAIN》（标注 2026-04-16 更新，2026-12-22 核实，涉及根域名/子域名记录检查）、Fortinet《Understanding DNS_PROBE_FINISHED_NXDOMAIN in Chrome》（2025-11-18 案例，2026-12-22 核实，补充私有 DNS、过滤与 DoH 可能造成的差异）。内容缺口：既有错误码指南覆盖 HTTP 4xx 与 Cloudflare 52x，但未单独解释 DNS 名称解析阶段；本文明确区分 NXDOMAIN、连接超时和 HTTP 状态码，并提供普通访客与域名管理员不同的诊断路径，不提供规避网络限制的方法。）
+
 ## D. 播放器、画面、声音与缓冲问题
 
 核心关键词种子：

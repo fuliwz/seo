@@ -81,7 +81,7 @@
 - [待研究] Pornhub 是全站故障还是单个页面异常？基础诊断流程
 - [待研究] 如何判断网站是否宕机？独立状态检测结果应如何解读
 - [待研究] DNS_PROBE_FINISHED_NXDOMAIN 是什么？域名解析错误说明
-- [待研究] ERR_CONNECTION_RESET 与 ERR_TIMED_OUT 有什么区别？
+- [已发布｜2026-12-23] ERR_CONNECTION_RESET 与 ERR_TIMED_OUT 的区别及诊断（文章标题：ERR_CONNECTION_RESET 与 ERR_TIMED_OUT 有什么区别？XVideos、XNXX、Pornhub 连接错误指南；URL：https://vip766.top/err-connection-reset-vs-timeout-guide.html；北京时间发布日期：2026-12-23 06:55:31；研究记录：中文 Google 搜索核对 Google Chrome 帮助《针对 Chrome 中的常见错误消息获取帮助》（持续维护页面，2026-12-23 检索，分别解释连接重置与连接超时）、《网页提示 ERR_CONNECTION_RESET 怎么办？连接重置与超时、502 的区别》（酌酒听风，2026-11-01，补充浏览器错误与 HTTP 状态响应的层次差异）、《ERR_CONNECTION_TIMED_OUT 怎么解决？Windows 网络排查》（2026-11，说明超时与设备/网络因素）；英文一手资料核对 Google Chrome Help《Get help with common error messages》（2026-12-23 核实）、《Fix connection and loading errors in Chrome》（2026-12-22 抓取，涵盖设备、浏览器、网络与网站因素）、Microsoft Learn《Troubleshoot TCP/IP connectivity》（2026-02 左右发布/维护，解释 TCP RESET 与抓包定位）、RFC 9293《Transmission Control Protocol》（2022-08 发布，定义 TCP Reset 机制）。内容缺口：现有 HTTP 状态码指南覆盖 4xx/451，DNS 指南覆盖 NXDOMAIN，XVideos 打不开页面仅为概述；本篇单独区分 RESET 与 TIMEOUT，强调浏览器错误不能单独确定故障来源，并提供按浏览器、设备、网络分层的对照表，不提供规避访问限制的方法。）
 - [已发布｜2026-12-10] HTTP 403、404、429、451 分别意味着什么？（文章标题：HTTP 403、404、429、451 有什么区别？XVideos、XNXX、Pornhub 错误码指南；URL：https://vip766.top/http-status-codes.html）
 - [待研究] Cloudflare 522/523 错误代表什么？如何理解源站连接失败
 - [待研究] SSL 证书警告、连接不安全和证书过期提示的区别

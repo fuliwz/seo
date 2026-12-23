@@ -130,7 +130,7 @@
 - [待研究] Safari 与 Chrome 的页面表现不同，如何进行对照测试？
 - [待研究] 无痕模式能否帮助判断浏览器问题？它能做什么、不能做什么
 - [待研究] Cookie 被阻止会导致哪些页面功能异常？
-- [待研究] JavaScript 被禁用时，搜索页和播放器可能出现什么表现？
+- [已发布｜2026-12-24] JavaScript 被禁用时页面交互可能出现的表现及浏览器设置核对（文章标题：XVideos、XNXX、Pornhub 页面显示不完整？JavaScript 被禁用的表现与检查方法；URL：https://vip766.top/javascript-disabled-page-guide.html；北京时间发布日期：2026-12-24 06:59:44；研究记录：中文 Google 搜索核对浏览器脚本禁用后的页面功能影响及浏览器设置说明；英文资料核对 Mozilla Support《JavaScript settings and preferences for interactive web pages》（最后更新 2025-08-16，说明 JavaScript 对菜单等交互的作用、扩展拦截及高级偏好设置风险）、Google Chrome Help《Change site settings permissions》（持续维护，2026-12-24 核实，说明可按站点单独管理权限）、Microsoft Support《Enable JavaScript》（2026-12-24 核实，说明 Edge、Safari、Chrome 设置入口）；补充参考 BBC Help《Why do I need JavaScript and how do I enable it?》（2026-12-24 检索，列出不同浏览器功能受影响及设置路径）。中文搜索结果中的泛化排障文章常把播放器失败直接归因于脚本或建议关闭拦截器；本文明确区分浏览器权限、扩展拦截、脚本资源请求和媒体资源故障，不推断三平台具体前端实现，不建议关闭全部防护，也不提供绕过组织策略或访问限制的方法。）
 - [待研究] 浏览器扩展如何影响页面脚本、缩略图和播放控件？
 - [待研究] 手机横屏、缩放和大字体设置如何影响页面布局？
 - [待研究] 旧版 Android/iOS 浏览器的兼容性问题如何识别？

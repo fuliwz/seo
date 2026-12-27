@@ -85,7 +85,7 @@
 - [已发布｜2026-12-10] HTTP 403、404、429、451 分别意味着什么？（文章标题：HTTP 403、404、429、451 有什么区别？XVideos、XNXX、Pornhub 错误码指南；URL：https://vip766.top/http-status-codes.html）
 - [待研究] Cloudflare 522/523 错误代表什么？如何理解源站连接失败
 - [待研究] SSL 证书警告、连接不安全和证书过期提示的区别
-- [待研究] 页面反复跳转或出现 redirect loop，可能是什么原因？
+- [已发布｜2026-12-28] 页面反复跳转与 ERR_TOO_MANY_REDIRECTS 的原因区分和访客排查（文章标题：XVideos、XNXX、Pornhub 页面反复跳转怎么办？ERR_TOO_MANY_REDIRECTS 判断指南；URL：https://vip766.top/redirect-loop-too-many-redirects-guide.html；北京时间发布日期：2026-12-28 06:58:55；研究记录：中文 Google 搜索核对 Google Chrome 帮助《针对 Chrome 中的常见错误消息获取帮助》（持续维护页面，2026-12-28 核实，说明重定向循环错误及 Cookie 可能相关）、阿里云《DCDN 加速后提示重定向的次数过多》（页面标注 2026-08-26 更新，解释 HTTP 回源与源站强制 HTTPS 形成循环）；英文资料核对 Cloudflare《ERR_TOO_MANY_REDIRECTS》（页面标注 2026-09-01 更新，列出 SSL/TLS 模式、边缘证书及重定向规则冲突）、IONOS《Fixing a redirect loop》（2026-12-28 检索，涵盖 Cookie、主机名、协议与 CDN 配置）、Webcompat issue #212600（2026-03-18 创建，记录一个 Android/Chrome 用户的 XVideos 重定向循环个案，仅作历史个案，不作为当前平台故障证据）。内容缺口：现有 DNS、HTTP 状态码、连接重置/超时和 HTTPS 证书文章均未专门解释浏览器收到连续跳转指令的情形；本文区分正常重定向与循环，说明访客侧 Cookie/浏览器对照和管理员侧代理回源配置是不同处理范围，并明确不提供替代域名或绕过限制的方法。)
 - [待研究] 只有一个浏览器打不开、其他浏览器正常：如何定位问题
 - [待研究] Wi-Fi 正常但移动网络异常（或相反）：如何记录和判断现象
 - [待研究] 首页正常、搜索页报错：如何区分页面路由与服务端故障
